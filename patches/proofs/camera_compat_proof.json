@@ -1,0 +1,7 @@
+{
+  "original_sha256": "4d8120911af6b5450656a245e8e8c40aac9780588b7feb29e7a04fd91fdb82e5",
+  "patched_sha256": "a8154d1967cef686bb45c10c7f1278c148e88249778e7975f74cdfe16d212278",
+  "purpose": "Only convert INVALID_OPERATION (-ENOSYS, -38) from optional addFrozenStateChangeCallback to OK. Preserve death notification and other errors.",
+  "patch_address": "0x120258",
+  "trampoline_address": "0x42ef68"
+}

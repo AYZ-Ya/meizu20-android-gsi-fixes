@@ -1,0 +1,8 @@
+{
+  "original_sha256": "e47c62e133c3dd42082434a5a2e7f1463f0e7ee19a07d9955c34049a9c9352bd",
+  "patched_sha256": "951759b12f0312b5f7a96b78e3e2607a7b3257a32af96955f87e54e86c04296a",
+  "offset": "0x2ef3",
+  "old_path": "/sys/class/leds/vibrator",
+  "new_path": "/sys/class/meizu/motor",
+  "changed_size": 24
+}

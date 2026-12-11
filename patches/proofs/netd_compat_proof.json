@@ -1,0 +1,160 @@
+{
+  "original_sha256": "1b2bb136a4de20830e92ed78d915edf0245f886a4c111526fdf63b6c1c798fa1",
+  "patched_sha256": "a99718798a22bcd558e155f9b4c2f814dd88b58bea49343cf5f9ad186d87702a",
+  "changes": [
+    {
+      "section": "egress/stats$6_1_26q2",
+      "instruction": 1421,
+      "source_register": 8,
+      "checked_instructions": [
+        1422,
+        1423,
+        1424,
+        1425,
+        1642
+      ]
+    },
+    {
+      "section": "egress/stats$6_1_26q2",
+      "instruction": 1423,
+      "source_register": 7,
+      "checked_instructions": [
+        1424,
+        1425,
+        1642
+      ]
+    },
+    {
+      "section": "egress/stats$5_10_26q2",
+      "instruction": 1421,
+      "source_register": 8,
+      "checked_instructions": [
+        1422,
+        1423,
+        1424,
+        1425,
+        1642
+      ]
+    },
+    {
+      "section": "egress/stats$5_10_26q2",
+      "instruction": 1423,
+      "source_register": 7,
+      "checked_instructions": [
+        1424,
+        1425,
+        1642
+      ]
+    },
+    {
+      "section": "egress/stats$5_10_u",
+      "instruction": 296,
+      "source_register": 8,
+      "checked_instructions": [
+        297,
+        298,
+        299,
+        300,
+        503
+      ]
+    },
+    {
+      "section": "egress/stats$5_10_u",
+      "instruction": 298,
+      "source_register": 7,
+      "checked_instructions": [
+        299,
+        300,
+        503
+      ]
+    },
+    {
+      "section": "egress/stats$5_10_t",
+      "instruction": 296,
+      "source_register": 8,
+      "checked_instructions": [
+        297,
+        298,
+        299,
+        300,
+        461
+      ]
+    },
+    {
+      "section": "egress/stats$5_10_t",
+      "instruction": 298,
+      "source_register": 7,
+      "checked_instructions": [
+        299,
+        300,
+        461
+      ]
+    },
+    {
+      "section": "egress/stats$5_4_t",
+      "instruction": 293,
+      "source_register": 8,
+      "checked_instructions": [
+        294,
+        295,
+        296,
+        297,
+        440
+      ]
+    },
+    {
+      "section": "egress/stats$5_4_t",
+      "instruction": 295,
+      "source_register": 7,
+      "checked_instructions": [
+        296,
+        297,
+        440
+      ]
+    },
+    {
+      "section": "egress/stats$4_19_t",
+      "instruction": 293,
+      "source_register": 8,
+      "checked_instructions": [
+        294,
+        295,
+        296,
+        297,
+        431
+      ]
+    },
+    {
+      "section": "egress/stats$4_19_t",
+      "instruction": 295,
+      "source_register": 7,
+      "checked_instructions": [
+        296,
+        297,
+        431
+      ]
+    },
+    {
+      "section": "egress/stats$4_9_t",
+      "instruction": 282,
+      "source_register": 8,
+      "checked_instructions": [
+        283,
+        284,
+        285,
+        286,
+        420
+      ]
+    },
+    {
+      "section": "egress/stats$4_9_t",
+      "instruction": 284,
+      "source_register": 7,
+      "checked_instructions": [
+        285,
+        286,
+        420
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+<resources>
+    <dimen name="status_bar_padding_start">20dp</dimen>
+    <dimen name="status_bar_padding_end">4dp</dimen>
+    <dimen name="status_bar_clock_starting_padding">7dp</dimen>
+    <dimen name="status_bar_clock_end_padding">0dp</dimen>
+    <dimen name="status_bar_padding_top">10px</dimen>
+    <dimen name="status_bar_clock_size">11.9sp</dimen>
+    <dimen name="status_bar_bindable_icon_size">17sp</dimen>
+    <dimen name="status_bar_icon_size">18.7dp</dimen>
+    <dimen name="status_bar_icon_size_sp">18.7sp</dimen>
+    <dimen name="status_bar_icon_drawing_size">12.75dp</dimen>
+    <dimen name="status_bar_composable_battery_icon_height">12.75sp</dimen>
+    <dimen name="status_bar_composable_connected_display_icon_height">9.35sp</dimen>
+    <dimen name="status_bar_composable_ethernet_icon_height">7.65sp</dimen>
+    <dimen name="status_bar_composable_icon_height">11.05sp</dimen>
+    <dimen name="status_bar_composable_icon_height_with_embedded_padding">12.75sp</dimen>
+    <dimen name="status_bar_composable_icon_spacing">5.1sp</dimen>
+    <dimen name="status_bar_composable_vpn_icon_height">6.8sp</dimen>
+    <dimen name="status_bar_composable_wifi_icon_height">10.2sp</dimen>
+    <dimen name="status_bar_connected_device_bt_indicator_size">14.45dp</dimen>
+    <dimen name="status_bar_mobile_container_height">15.3sp</dimen>
+    <dimen name="status_bar_mobile_container_height_updated">10.2sp</dimen>
+    <dimen name="status_bar_mobile_inout_container_size">14.45sp</dimen>
+    <dimen name="status_bar_mobile_roam_size">6.8sp</dimen>
+    <dimen name="status_bar_mobile_roam_size_updated">8.5sp</dimen>
+    <dimen name="status_bar_mobile_signal_size">12.75sp</dimen>
+    <dimen name="status_bar_mobile_signal_size_updated">10.2sp</dimen>
+    <dimen name="status_bar_mobile_type_size">13.6sp</dimen>
+    <dimen name="status_bar_mobile_type_size_updated">10.2sp</dimen>
+</resources>

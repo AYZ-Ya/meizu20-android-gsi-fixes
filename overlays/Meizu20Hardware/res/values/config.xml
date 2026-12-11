@@ -1,0 +1,8 @@
+<resources>
+    <bool name="config_showNavigationBar">true</bool>
+    <dimen name="status_bar_height_default">116px</dimen>
+    <dimen name="status_bar_height_portrait">116px</dimen>
+    <dimen name="status_bar_height_landscape">116px</dimen>
+    <string name="config_mainBuiltInDisplayCutout" translatable="false">M0,63.01m-30.73,0a30.73,30.73 0,1 1,61.46 0a30.73,30.73 0,1 1,-61.46 0</string>
+    <bool name="config_fillMainBuiltInDisplayCutout">true</bool>
+</resources>

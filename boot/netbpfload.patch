@@ -1,0 +1,13 @@
+diff --git a/system/etc/init/netbpfload.rc b/system/etc/init/netbpfload.rc
+index 408762b..6894220 100644
+--- a/system/etc/init/netbpfload.rc
++++ b/system/etc/init/netbpfload.rc
+@@ -47,6 +47,8 @@ on load-bpf-programs
+
+     # 'exec_start' is synchronous, a successful bpfloader invocation will
+     # result in 'bpf.progs_loaded' property being set to '1'.
++    exec_start dsu_prepare
++    restart vendor.qti.vibrator
+     exec_start bpfloader
+
+     # Wait for bpf programs to be loaded before proceeding.

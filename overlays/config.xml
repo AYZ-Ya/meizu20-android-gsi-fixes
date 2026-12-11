@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+    <overlay package="local.meizu20.gsi.hardware" enabled="true" mutable="false" />
+    <overlay package="local.meizu20.gsi.systemui" enabled="true" mutable="false" />
+    <overlay package="com.android.internal.systemui.navbar.gestural" enabled="true" mutable="true" />
+</config>

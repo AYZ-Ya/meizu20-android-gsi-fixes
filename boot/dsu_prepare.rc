@@ -1,0 +1,6 @@
+service dsu_prepare /system/bin/sh /system/etc/dsu_prepare.sh
+    user root
+    group root log readproc
+    seclabel u:r:magisk:s0
+    disabled
+    oneshot

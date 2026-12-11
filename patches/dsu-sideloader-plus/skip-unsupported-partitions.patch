@@ -1,0 +1,12 @@
+diff --git a/app/src/main/java/yangfentuozi/dsusideloaderplus/installer/root/DSUInstaller.kt b/app/src/main/java/yangfentuozi/dsusideloaderplus/installer/root/DSUInstaller.kt
+index e30b1e3..8c2fbe9 100644
+--- a/app/src/main/java/yangfentuozi/dsusideloaderplus/installer/root/DSUInstaller.kt
++++ b/app/src/main/java/yangfentuozi/dsusideloaderplus/installer/root/DSUInstaller.kt
+@@ -96,6 +96,6 @@ class DSUInstaller(
+         if (!name.endsWith(".img")) {
+             return false
+         }
+-        val partitionName = name.substringAfterLast(".")
++        val partitionName = name.substringBeforeLast(".")
+         return isPartitionSupported(partitionName)
+     }
