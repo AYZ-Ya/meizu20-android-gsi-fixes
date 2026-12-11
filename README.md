@@ -15,7 +15,7 @@
 
 Android 17 QPR3 Beta 3 的修复覆盖 DSU 启动、内核 BPF 与相机服务兼容、手势导航、状态栏和基础震动。实机确认可进入锁屏和桌面，Wi-Fi、手势、状态栏及定时震动正常。详细条件和结果见上表的 Release。
 
-One UI 8 的方案覆盖 Galaxy Store 安装权限、联网检测、系统音频和 Bixby 初始化，提供 DSU 整合镜像及 Magisk 模块。两套方案均以 [DSU Sideloader Plus](https://github.com/yangFenTuoZi/DSU-Sideloader-Plus) 作为实测安装入口。
+One UI 8 的方案覆盖 Galaxy Store 安装权限、联网检测、系统音频和 Bixby 初始化，提供可用于现有 GSI 的 Magisk 模块。两套方案均以 [DSU Sideloader Plus](https://github.com/yangFenTuoZi/DSU-Sideloader-Plus) 作为实测安装入口。
 
 ## English summary
 
