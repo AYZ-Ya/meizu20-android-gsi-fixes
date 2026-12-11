@@ -1,0 +1,6 @@
+id=meizu20_oneui_store_identity
+name=MEIZU20 One UI Convenience Fixes
+version=1.0
+versionCode=10
+author=Local
+description=One UI 8 only: Galaxy Store, Magisk manager, identity, network validation, audioserver effects config, lower system UI sound level, Bixby Wakeup service and CSC. Existing Magisk root required.
