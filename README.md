@@ -4,6 +4,12 @@ English summary below.
 
 面向 MEIZU 20 的 AOSP Android 17 DSU 适配，解决启动回退、手势导航缺失和震动无输出，并调整状态栏开孔、边距及图标比例。仓库提供设备上已采用的修复方法、补丁脚本、运行时资源叠加层（RRO）和验证记录。
 
+## 版本与下载
+
+| Android GSI | 构建 ID / 构建号 | 修复资料 | 官方基础镜像 |
+| --- | --- | --- | --- |
+| Android 17 QPR3 Beta 3 GSI | `DP11.261016.003` / `16708287` | [Release](https://github.com/AYZ-Ya/meizu20-android17-gsi-fixes/releases/tag/dp11.261016.003-16708287) | [ARM64、无 GMS，约 1.19 GB](https://dl.google.com/developers/android/cinnamonbun/images/gsi/aosp_arm64-exp-DP11.261016.003-16708287-d735a3b1.zip) |
+
 ## 实机基线
 
 | 项目 | 已验证环境 |
